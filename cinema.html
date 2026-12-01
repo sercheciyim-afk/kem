@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#190e0d"><title>Кинотеатр Кэма — Kami Design</title><meta name="description" content="Урок в уютном кинотеатре Кэма. Посмотри видео и пройди в кабинет за первым дизайнерским заказом."><link rel="icon" href="./assets/favicon.svg"><link rel="stylesheet" href="./cinema.css"></head>
+<body>
+<main id="cinema" class="cinema">
+ <div class="room-wash"></div>
+ <div id="cinema-world" class="cinema-world"><picture><source media="(orientation:portrait)" srcset="./assets/atelier/cinema-mobile.png"><img id="cinema-image" src="./assets/atelier/cinema-desktop.png" alt="Тёплый деревянный кинозал с проектором, большим экраном и дверью в кабинет справа"></picture>
+  <div id="projection-slot" class="projection-slot"></div>
+  <a id="study-door" class="study-door" href="./atelier.html" aria-label="Открыть дверь в интерактивный кабинет"><span>Открыть дверь</span></a>
+ </div>
+ <header class="cinema-header"><a href="./index.html">Первая комната</a><div class="room-actions"><button id="kem-sound" aria-label="Включить голос Кэма" aria-pressed="false">♪</button><button id="room-fullscreen" aria-label="Развернуть комнату на весь экран">⛶</button></div></header>
+ <div id="cinema-guide" class="cinema-guide"><button id="follow-kem" class="follow-kem" aria-label="Пойти с Кэмом в кабинет"><canvas id="cinema-kem" aria-label="Кэм"></canvas></button><p id="cinema-caption" aria-live="polite">Располагайся. Урок уже на экране.</p></div>
+
+</main>
+<div id="player-shell" class="player-shell"><iframe id="lesson-player" src="https://kinescope.io/embed/so5Q27DqyHaMQRqCQsj1PN" title="Урок о веб-дизайне и вайбкодинге" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; clipboard-write" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<script type="module" src="./js/cinema.js"></script></body></html>
